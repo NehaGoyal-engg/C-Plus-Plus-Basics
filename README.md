@@ -1,2 +1,2 @@
 # C-Plus-Plus-Basics
-Author - Neha Goyal(the SWE)
+Author - Neha(the SWE)
